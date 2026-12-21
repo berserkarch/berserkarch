@@ -64,6 +64,7 @@ wpa_supplicant
 
 # -- Shell, Editors & Live Environment Tools --
 zsh
+grml-zsh-config
 nano
 vim
 git
@@ -88,7 +89,6 @@ berserk-mirrorlist
 # -- BerserkArch Meta Packages --
 berserk-hooks
 berserk-grub-theme
-berserk-user-config
 berserk-plymouth-theme
 berserk-neofetch
 berserk
