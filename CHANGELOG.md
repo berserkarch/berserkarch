@@ -2,18 +2,20 @@
 
 **Repository:** [berserkarch](https://gitlab.com/berserkarch/iso-profiles/berserkarch)
 
-**Generated:** 2026-12-21 19:12:56
+**Generated:** 2026-12-21 20:22:26
 
 ## December 2026
 
 ### 📦 Dependencies
 
+- **Updated changelog** ([8cc2a7f](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/8cc2a7f7a95bc7e917204cfe9aa1d18b545353e2)) - *Gaurav Raj* `2026-12-21 19:13` *(1 files, +3/-1)*
 - **Updated changelog** ([f1b66ec](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/f1b66ece68d5a7f19880f218a4c4ae06d0451a87)) - *Gaurav Raj* `2026-12-21 18:33` *(1 files, +3/-1)*
 - **Updated changelog** ([02c7d90](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/02c7d90beaf2968c71add97510bfdb5af7e4e313)) - *Gaurav Raj* `2026-12-21 13:52` *(1 files, +11/-1)*
 - **Updated changelog** ([b86f8d2](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/b86f8d209cc8df513c03d59a997fe3225cf21eb7)) - *Gaurav Raj* `2026-12-21 12:29` *(1 files, +192/-0)*
 
 ### 🔧 Other Changes
 
+- **Packages: drop berserk-btweak (berserk fix replaces it)** ([9863d19](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/9863d1924cd75363396e6dbd89b25d736cf9295f)) - *Gaurav Raj* `2026-12-21 20:22` *(1 files, +0/-1)*
 - **Drop berserk-omz (merged into berserk-user-config)** ([d4b4a14](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/d4b4a14c6ee86a4d7b674ae88e5e0aaf2b759d59)) - *Gaurav Raj* `2026-12-21 19:10` *(1 files, +0/-1)*
 - **Drop the live system's /etc/environment; pam's stock file applies** ([74d22a5](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/74d22a538b931705ce82edee5d98ff2dfdec2e63)) - *Gaurav Raj* `2026-12-21 18:33` *(1 files, +0/-9)*
 - **Wiki link: berserkarch.org/wiki (wiki.berserkarch.org has no DNS)** ([d5d9f79](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/d5d9f7966004d4136ec0a4b5740fe69705a7f309)) - *Gaurav Raj* `2026-12-21 13:46` *(2 files, +2/-2)*
