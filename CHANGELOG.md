@@ -2,7 +2,17 @@
 
 **Repository:** [berserkarch](https://gitlab.com/berserkarch/iso-profiles/berserkarch)
 
-**Generated:** 2026-12-21 12:25:18
+**Generated:** 2026-12-21 13:52:03
+
+## December 2026
+
+### 📦 Dependencies
+
+- **Updated changelog** ([b86f8d2](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/b86f8d209cc8df513c03d59a997fe3225cf21eb7)) - *Gaurav Raj* `2026-12-21 12:29` *(1 files, +192/-0)*
+
+### 🔧 Other Changes
+
+- **Wiki link: berserkarch.org/wiki (wiki.berserkarch.org has no DNS)** ([d5d9f79](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/d5d9f7966004d4136ec0a4b5740fe69705a7f309)) - *Gaurav Raj* `2026-12-21 13:46` *(2 files, +2/-2)*
 
 ## September 2026
 
