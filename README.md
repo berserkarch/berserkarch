@@ -6,7 +6,7 @@ Repo: [https://github.com/berserkarch/berserkarch](https://github.com/berserkarc
 
 Official Website: [https://berserkarch.org/](https://berserkarch.org)
 
-Official Wiki/Docs: [https://wiki.berserkarch.org/](https://wiki.berserkarch.org)
+Official Wiki/Docs: [https://berserkarch.org/wiki](https://berserkarch.org/wiki)
 
 ## Creator
 
