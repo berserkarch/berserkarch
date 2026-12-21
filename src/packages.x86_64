@@ -88,7 +88,6 @@ berserk-mirrorlist
 # -- BerserkArch Meta Packages --
 berserk-hooks
 berserk-grub-theme
-berserk-omz
 berserk-user-config
 berserk-plymouth-theme
 berserk-btweak
