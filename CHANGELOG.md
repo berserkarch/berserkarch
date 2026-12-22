@@ -2,12 +2,14 @@
 
 **Repository:** [berserkarch](https://gitlab.com/berserkarch/iso-profiles/berserkarch)
 
-**Generated:** 2026-12-21 23:20:04
+**Generated:** 2026-12-22 18:32:42
 
 ## December 2026
 
 ### 📦 Dependencies
 
+- **Pacman.conf: include the repos from berserk-mirrorlist** ([5801171](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/5801171d9122f670886f799542f2f2a45c90d8b1)) - *Gaurav Raj* `2026-12-22 18:32` *(1 files, +2/-22)*
+- **Updated changelog** ([06127dc](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/06127dc1570af1e4c49189781f80fbf98a16ed3c)) - *Gaurav Raj* `2026-12-21 23:20` *(1 files, +3/-1)*
 - **Updated changelog** ([a2dc72f](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/a2dc72fd6f7832df7c91c2d8e872e03cfe850373)) - *Gaurav Raj* `2026-12-21 20:22` *(1 files, +3/-1)*
 - **Updated changelog** ([8cc2a7f](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/8cc2a7f7a95bc7e917204cfe9aa1d18b545353e2)) - *Gaurav Raj* `2026-12-21 19:13` *(1 files, +3/-1)*
 - **Updated changelog** ([f1b66ec](https://gitlab.com/berserkarch/iso-profiles/berserkarch/-/commit/f1b66ece68d5a7f19880f218a4c4ae06d0451a87)) - *Gaurav Raj* `2026-12-21 18:33` *(1 files, +3/-1)*
